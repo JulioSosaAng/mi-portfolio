@@ -7,7 +7,7 @@ const certificationsData = [
     issuer: 'Teclab Instituto Técnico Superior',
     date: 'Res. 2023-3691-GCABA-MEDGC',
     link: 'certificates/certificado-data-science-teclab.pdf',
-    linkLabel: 'Ver diploma (PDF) ',
+    linkLabel: 'Ver diploma (PDF)',
     platform: 'Título Oficial',
     tags: ['Ciencia de Datos', 'Tecnicatura Superior', 'Python & Analytics', 'Validez Nacional GCABA'],
     iconType: 'teclab',
