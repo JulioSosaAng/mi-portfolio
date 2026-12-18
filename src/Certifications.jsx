@@ -3,7 +3,7 @@ import './index.css';
 
 const certificationsData = [
   {
-    title: 'Certificado Intermedio de Data Science',
+    title: 'Tecnico Superior en Ciencia de Datos',
     issuer: 'Teclab Instituto Técnico Superior',
     date: 'Res. 2023-3691-GCABA-MEDGC',
     link: 'certificates/certificado-data-science-teclab.pdf',
